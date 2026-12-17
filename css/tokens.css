@@ -1,0 +1,90 @@
+/* Design tokens — Editorial Research Notebook × Precision Routing */
+:root {
+  /* Light theme (default) */
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-alt: #ece8df;
+  --surface-elevated: #fbfaf7;
+  --text: #15181c;
+  --text-muted: #4f5660;
+  --border: #d6d0c4;
+  --border-strong: #b8b0a1;
+
+  --accent: #0f6a63;
+  --accent-hover: #0b534d;
+  --accent-soft: #e0efed;
+  --accent-contrast: #ffffff;
+
+  --accent-warm: #9a3919;
+  --accent-warm-soft: #f7e6df;
+
+  --grid-line: rgba(21, 24, 28, 0.055);
+  --shadow-sm: 0 1px 2px rgba(21, 24, 28, 0.06);
+  --shadow-md: 0 12px 32px rgba(21, 24, 28, 0.08);
+  --shadow-lg: 0 20px 56px rgba(21, 24, 28, 0.14);
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.3rem;
+  --text-2xl: clamp(1.6rem, 3.2vw, 2.25rem);
+  --text-hero: clamp(2.5rem, 6.2vw, 4.5rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1120px;
+  --header-h: 4.25rem;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 220ms;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0e1113;
+  --surface: #161b1f;
+  --surface-alt: #1e252a;
+  --surface-elevated: #1b2227;
+  --text: #f2efe9;
+  --text-muted: #a8b0b8;
+  --border: #2b343b;
+  --border-strong: #3d4851;
+
+  --accent: #45b8ac;
+  --accent-hover: #64cbc0;
+  --accent-soft: rgba(69, 184, 172, 0.14);
+  --accent-contrast: #0b1414;
+
+  --accent-warm: #f08a65;
+  --accent-warm-soft: rgba(240, 138, 101, 0.14);
+
+  --grid-line: rgba(242, 239, 233, 0.045);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.56);
+}
